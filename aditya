@@ -1,0 +1,3 @@
+#include<stdio.h>
+int main(){//Print a messager to the screen printf("Hello,World!\n");return 0;//
+Exit the program successfully}
